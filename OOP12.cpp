@@ -1,0 +1,36 @@
+#include <iostream>
+using namespace std;
+
+template <class T>
+class Data
+{
+    T value;
+
+public:
+    void set(T v)
+    {
+        value = v;
+    }
+
+    void display()
+    {
+        cout << value << endl;
+    }
+};
+
+int main()
+{
+    Data<int> a;
+    a.set(10);
+    a.display();
+
+    Data<float> b;
+    b.set(5.5);
+    b.display();
+
+    Data<string> c;
+    c.set("Hello");
+    c.display();
+
+    return 0;
+}
